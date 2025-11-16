@@ -41,7 +41,7 @@
     "cheerio": "0.10.7",
     "express": "4.17.1",
     "express-session": "1.14.2",
-    "mocha": "8.2.1",
+    "mocha": "11.7.5",
     "request": "2.88.0",
     "timekeeper": "2.2.0",
     "uid2": "0.0.3"
